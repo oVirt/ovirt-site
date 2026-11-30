@@ -11,13 +11,12 @@ ruby RUBY_VERSION
 # Happy Jekylling!
 
 gem "jekyll", '~> 3'
+gem "logger", "1.5.3"
 
 group :jekyll_plugins do
-  gem "activesupport"
-  gem "jekyll-sass-converter"
-  gem "kramdown"
+  gem "activesupport", "~> 8.1.0"
   gem "kramdown-parser-gfm"
-  gem "liquid"
+  gem "liquid", "~> 4.0", ">= 4.0.4"
   gem "jekyll-redirect-from"
   gem "jekyll-sitemap"
   gem "jekyll-paginate"
@@ -30,7 +29,7 @@ group :jekyll_plugins do
   gem "jekyll-font-awesome-sass"
   gem 'jekyll-analytics'
   gem 'jekyll-asciidoc'
-  gem 'nokogiri', '~> 1.14.3'
+  gem 'nokogiri', '~> 1.16'
 end
 
 # for syntax highlighting
@@ -40,6 +39,6 @@ gem 'coderay', '~> 1.1', '>= 1.1.2'
 gem 'hash_dot', '~> 2.4.2'
 
 # for checking broken links
-gem 'html-proofer'
+gem 'html-proofer', '3.19.3'
 
 gem "webrick"

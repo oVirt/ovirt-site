@@ -53,7 +53,7 @@ jobs:
     name: Build website
     needs: check
     runs-on: ubuntu-latest
-    container: quay.io/centos/centos:stream9
+    container: quay.io/centos/centos:stream10
     steps:
     - name: Checkout repo
       uses: actions/checkout@v6

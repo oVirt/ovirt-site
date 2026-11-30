@@ -54,7 +54,7 @@ jobs:
   build:
     name: Build preview
     runs-on: ubuntu-latest
-    container: quay.io/centos/centos:stream9
+    container: quay.io/centos/centos:stream10
     outputs:
       PR_ID: ${{steps.details.outputs.PR_ID}}
       PREVIEW_PATH: ${{steps.details.outputs.PREVIEW_PATH}}

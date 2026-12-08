@@ -34,7 +34,7 @@ include::common/upgrade/snip-RHV_upgrade_prerequisites.adoc[leveloffset=+1]
 Only the {engine-name} virtual machine should remain on the host until after you have finished upgrading the host. Migrate any virtual machines other than the {engine-name} virtual machine to another host in the same cluster.
 
 You can use Live Migration to minimize virtual machine down-time. For more information, see
-link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#sect-Migrating_Virtual_Machines_Between_Hosts[Migrating Virtual Machines Between Hosts] in the _Virtual Machine Management Guide_ for more information.
+link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#sect-Migrating_Virtual_Machines_Between_Hosts[Migrating Virtual Machines Between Hosts] in the _Virtual Machine Management Guide_ for more information.
 
 include::common/she/snip-Enabling_Global_Maintenance_Mode.adoc[leveloffset=+1]
 

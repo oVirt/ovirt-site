@@ -41,5 +41,5 @@ To find the optimal number of threads, benchmark the performance of your virtual
 
 .Additional resources
 
-* link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#configuring_high_performance_virtual_machines_templates_and_pools[Configuring High-Performance Virtual Machines, Templates, and Pools]
+* link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#configuring_high_performance_virtual_machines_templates_and_pools[Configuring High-Performance Virtual Machines, Templates, and Pools]
 * link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#Virtual_Machine_Resource_Allocation_settings_explained[Virtual Machine Resource Allocation Settings Explained]

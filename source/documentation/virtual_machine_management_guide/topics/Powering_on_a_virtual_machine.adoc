@@ -11,7 +11,7 @@ The *Status* of the virtual machine changes to `Up`, and the operating system in
 
 [NOTE]
 ====
-A virtual machine will not start on a host with an overloaded CPU. By default, a host's CPU is considered overloaded if it has a load of more than 80% for 2 minutes, but these values can be changed using scheduling policies. See link:{URL_virt_product_docs}{URL_format}administration_guide/index#sect-Scheduling_Policies[Scheduling Policies] in the _Administration Guide_ for more information.
+A virtual machine will not start on a host with an overloaded CPU. By default, a host's CPU is considered overloaded if it has a load of more than 80% for 2 minutes, but these values can be changed using scheduling policies. See link:{URL_virt_product_docs}{URL_format}administration_guide#sect-Scheduling_Policies[Scheduling Policies] in the _Administration Guide_ for more information.
 ====
 
 .Troubleshooting
@@ -27,7 +27,7 @@ Possible solutions to this problem:
 
 * Make sure that *hard disk* is selected in the boot sequence, and the disk that the virtual machine is booting from must be set as *Bootable*.
 
-* Create a link:{URL_virt_product_docs}{URL_format}/virtual_machine_management_guide/index#Creating_a_cloned_virtual_machine_based_on_a_template[Cloned Virtual Machine Based on a Template].
+* Create a link:{URL_virt_product_docs}{URL_format}/virtual_machine_management_guide#Creating_a_cloned_virtual_machine_based_on_a_template[Cloned Virtual Machine Based on a Template].
 
 * Create a new virtual machine with a local boot disk managed by {virt-product-shortname} that contains the OS and application binaries.
 

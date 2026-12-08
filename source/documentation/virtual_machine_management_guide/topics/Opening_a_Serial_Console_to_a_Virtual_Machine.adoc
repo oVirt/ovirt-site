@@ -13,12 +13,12 @@ The serial console is accessed through TCP port 2222 on the {engine-name}. This 
 
 You must configure the following firewall rules to allow a serial console:
 
-* link:{URL_virt_product_docs}{URL_format}planning_and_prerequisites_guide/index#RHV-manager-firewall-requirements_oVirt_planning[Rule "M3"] for the {engine-name} firewall
-* link:{URL_virt_product_docs}{URL_format}planning_and_prerequisites_guide/index#host-firewall-requirements_oVirt_planning[Rule "H2"] for the host firewall
+* link:{URL_virt_product_docs}{URL_format}planning_and_prerequisites_guide#RHV-manager-firewall-requirements_oVirt_planning[Rule "M3"] for the {engine-name} firewall
+* link:{URL_virt_product_docs}{URL_format}planning_and_prerequisites_guide#host-firewall-requirements_oVirt_planning[Rule "H2"] for the host firewall
 
 The serial console relies on the `ovirt-vmconsole` package and the `ovirt-vmconsole-proxy` on the {engine-name} and the `ovirt-vmconsole` package and the `ovirt-vmconsole-host` package on the hosts.
 
-These packages are installed by default on new installations. To install the packages on existing installations, link:{URL_virt_product_docs}{URL_format}administration_guide/index#Reinstalling_Hosts[reinstall the hosts].
+These packages are installed by default on new installations. To install the packages on existing installations, link:{URL_virt_product_docs}{URL_format}administration_guide#Reinstalling_Hosts[reinstall the hosts].
 
 *Enabling a Virtual Machine's Serial Console*
 

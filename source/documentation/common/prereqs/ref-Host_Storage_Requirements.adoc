@@ -27,4 +27,4 @@ The minimum storage requirements for host installation are listed below. However
 
 If you are also installing the {engine-appliance-name} for self-hosted engine installation, `/var/tmp` must be at least 10 GB.
 
-If you plan to use memory overcommitment, add enough swap space to provide virtual memory for all of virtual machines. See link:{URL_virt_product_docs}{URL_format}administration_guide/index#Cluster_Optimization_Settings_Explained[Memory Optimization].
+If you plan to use memory overcommitment, add enough swap space to provide virtual memory for all of virtual machines. See link:{URL_virt_product_docs}{URL_format}administration_guide#Cluster_Optimization_Settings_Explained[Memory Optimization].

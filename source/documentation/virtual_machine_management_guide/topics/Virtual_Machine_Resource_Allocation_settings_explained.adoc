@@ -158,7 +158,7 @@ where _other-nic-properties_ is a semicolon-separated list of pre-existing NIC c
 
 |
 |*Disk Profile*
-|The disk profile to assign to the virtual disk. Disk profiles are created based on storage profiles defined in the data centers. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#Creating_a_Disk_Profile[Creating a Disk Profile].
+|The disk profile to assign to the virtual disk. Disk profiles are created based on storage profiles defined in the data centers. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide#Creating_a_Disk_Profile[Creating a Disk Profile].
 | Not applicable.
 
 |===

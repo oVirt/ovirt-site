@@ -14,4 +14,4 @@ Double-click the USB Filter Editor shortcut icon on your desktop. This opens the
 You have removed a USB policy from the USB Filter Editor. You need to export USB filter policies to the {virt-product-fullname} {engine-name} for them to take effect.
 
 .Additional resources
-* link:{URL_virt_product_docs}{URL_format}administration_guide/index#Exporting_a_USB_policy[Exporting a USB Policy]
+* link:{URL_virt_product_docs}{URL_format}administration_guide#Exporting_a_USB_policy[Exporting a USB Policy]

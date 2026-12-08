@@ -81,5 +81,5 @@ connection.close()
 
 [NOTE]
 ====
-The CD image and floppy disk file must be available to the virtual machine. See link:{URL_virt_product_docs}{URL_format}administration_guide/index#Uploading_Images_to_a_Data_Storage_Domain[Uploading Images to a Data Storage Domain] for details.
+The CD image and floppy disk file must be available to the virtual machine. See link:{URL_virt_product_docs}{URL_format}administration_guide#Uploading_Images_to_a_Data_Storage_Domain[Uploading Images to a Data Storage Domain] for details.
 ====

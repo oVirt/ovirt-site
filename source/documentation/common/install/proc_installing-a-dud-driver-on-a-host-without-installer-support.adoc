@@ -36,7 +36,7 @@ You can search for DUDs or modules for CentOS Stream at the following locations:
 * link:https://wiki.centos.org/SpecialInterestGroup/Kmods[Kmods Special Interest Group]
 endif::ovirt-doc[]
 
-. Install {hypervisor-shortname}. See link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_self-hosted_engine_using_the_command_line/index#Installing_Red_Hat_Virtualization_Hosts_SHE_cli_deploy[Installing {hypervisor-fullname}s] in _Installing {virt-product-fullname} as a self-hosted engine using the command line_.
+. Install {hypervisor-shortname}. See link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_self-hosted_engine_using_the_command_line#Installing_Red_Hat_Virtualization_Hosts_SHE_cli_deploy[Installing {hypervisor-fullname}s] in _Installing {virt-product-fullname} as a self-hosted engine using the command line_.
 +
 [IMPORTANT]
 ====

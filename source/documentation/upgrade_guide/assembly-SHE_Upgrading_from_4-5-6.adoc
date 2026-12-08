@@ -19,7 +19,7 @@ This upgrade requires replacing the {engine-name} virtual machine. Unlike previo
 You must back up your existing {engine-name}, deploy a new {engine-name} virtual machine using the 4.5.7 Kiwi appliance, and restore the backup to the new {engine-name}.
 ====
 
-Version 4.5.7 introduces the Kiwi-built {engine-appliance-name}, which uses a qcow2 format and supports UEFI boot. For more information about the new appliance format, see link:{URL_virt_product_docs}{URL_format}installing_ovirt_as_a_self-hosted_engine_using_the_command_line/index#Kiwi_Appliance_Support_and_UEFI_Boot_SHE_cli_deploy[Kiwi Appliance Support and UEFI Boot Automation] in the _Installing {virt-product-fullname} as a self-hosted engine using the command line_ guide.
+Version 4.5.7 introduces the Kiwi-built {engine-appliance-name}, which uses a qcow2 format and supports UEFI boot. For more information about the new appliance format, see link:{URL_virt_product_docs}{URL_format}installing_ovirt_as_a_self-hosted_engine_using_the_command_line#Kiwi_Appliance_Support_and_UEFI_Boot_SHE_cli_deploy[Kiwi Appliance Support and UEFI Boot Automation] in the _Installing {virt-product-fullname} as a self-hosted engine using the command line_ guide.
 
 == Overview of the upgrade process
 
@@ -49,7 +49,7 @@ Before beginning the upgrade, ensure the following requirements are met:
 +
 [IMPORTANT]
 ====
-If any of your hosts are still running CentOS Stream 8 or another EL8 distribution, you must replace those hosts with EL9 hosts *before* proceeding with this upgrade. Host operating system upgrades are out of scope for this procedure. See link:{URL_virt_product_docs}{URL_format}administration_guide/index#Adding_standard_hosts_to_the_Manager_host_tasks[Adding standard hosts to the {engine-name}] in the _Administration Guide_ for information on adding new hosts.
+If any of your hosts are still running CentOS Stream 8 or another EL8 distribution, you must replace those hosts with EL9 hosts *before* proceeding with this upgrade. Host operating system upgrades are out of scope for this procedure. See link:{URL_virt_product_docs}{URL_format}administration_guide#Adding_standard_hosts_to_the_Manager_host_tasks[Adding standard hosts to the {engine-name}] in the _Administration Guide_ for information on adding new hosts.
 ====
 
 * *Fully qualified domain name:* The new {engine-name} must use the same fully qualified domain name (FQDN) as the original {engine-name}. Ensure forward and reverse DNS lookup records are correctly configured.
@@ -59,8 +59,8 @@ If any of your hosts are still running CentOS Stream 8 or another EL8 distributi
 * *Regular host available:* There must be at least one regular host (not a self-hosted engine node) in the environment to hold the Storage Pool Manager (SPM) role during the migration. If a regular host is not already the SPM, move the SPM role before creating the backup by selecting a regular host and clicking menu:Management[Select as SPM].
 +
 If no regular hosts are available:
-** Remove the self-hosted engine configuration from one node (but do not remove the node from the environment). See link:{URL_virt_product_docs}{URL_format}administration_guide/index#Removing_a_Host_from_a_Self-Hosted_Engine_Environment[Removing a Host from a Self-Hosted Engine Environment] in the _Administration Guide_.
-** Or add a new regular host. See link:{URL_virt_product_docs}{URL_format}administration_guide/index#Adding_standard_hosts_to_the_Manager_host_tasks[Adding standard hosts to the {engine-name}] in the _Administration Guide_.
+** Remove the self-hosted engine configuration from one node (but do not remove the node from the environment). See link:{URL_virt_product_docs}{URL_format}administration_guide#Removing_a_Host_from_a_Self-Hosted_Engine_Environment[Removing a Host from a Self-Hosted Engine Environment] in the _Administration Guide_.
+** Or add a new regular host. See link:{URL_virt_product_docs}{URL_format}administration_guide#Adding_standard_hosts_to_the_Manager_host_tasks[Adding standard hosts to the {engine-name}] in the _Administration Guide_.
 
 * *Data center compatibility:* The data center compatibility level should be set to the latest supported version to ensure compatibility with the updated storage version.
 
@@ -71,7 +71,7 @@ If no regular hosts are available:
 
 Before placing the environment in global maintenance mode, migrate all virtual machines (except the {engine-name} virtual machine) from the self-hosted engine host to other hosts in the cluster.
 
-You can use Live Migration to minimize virtual machine downtime. For more information, see link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#sect-Migrating_Virtual_Machines_Between_Hosts[Migrating Virtual Machines Between Hosts] in the _Virtual Machine Management Guide_.
+You can use Live Migration to minimize virtual machine downtime. For more information, see link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#sect-Migrating_Virtual_Machines_Between_Hosts[Migrating Virtual Machines Between Hosts] in the _Virtual Machine Management Guide_.
 
 include::common/she/snip-Enabling_Global_Maintenance_Mode.adoc[leveloffset=+1]
 
@@ -279,7 +279,7 @@ The {engine-appliance-name} is a pre-built image that was installed during deplo
 # dnf install -y centos-release-ovirt45
 ----
 +
-For other distributions, see link:{URL_virt_product_docs}{URL_format}installing_ovirt_as_a_self-hosted_engine_using_the_command_line/index#Enabling_the_Red_Hat_Virtualization_Manager_Repositories_install_RHVM[Enabling the {virt-product-fullname} {engine-name} Repositories].
+For other distributions, see link:{URL_virt_product_docs}{URL_format}installing_ovirt_as_a_self-hosted_engine_using_the_command_line#Enabling_the_Red_Hat_Virtualization_Manager_Repositories_install_RHVM[Enabling the {virt-product-fullname} {engine-name} Repositories].
 
 . Update the system to ensure all packages are current:
 +

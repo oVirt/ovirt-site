@@ -56,7 +56,7 @@ ifdef::rhv-doc[]
 endif::rhv-doc[]
 ifdef::ovirt-doc[]
 :URL_format:
-:URL_virt_product_docs: https://ovirt.org/documentation/
+:URL_virt_product_docs: /documentation/
 :URL_rest_api_doc: https://ovirt.github.io/ovirt-engine-api-model/4.4/
 endif::ovirt-doc[]
 // :URL_downstream_virt_product_docs: - For URLs that should point to the downstream (RHV) even in oVirt docs.
@@ -67,8 +67,8 @@ endif::ovirt-doc[]
 :URL_satellite_docs: {URL_customer-portal}{URL_docs}{URL_lang-locale}{URL_product_satellite}{URL_vernum_satellite}
 // For example, the section "Managing searches saved as"
 // Managing searches saved as
-// RHV:   link:{URL_virt_product_docs}{URL_format}administration_guide/index#chap-Bookmarks[public bookmarks].
-// oVirt: link:{URL_virt_product_docs}{URL_format}administration_guide/index#chap-Bookmarks[public bookmarks]
+// RHV:   link:{URL_virt_product_docs}{URL_format}administration_guide#chap-Bookmarks[public bookmarks].
+// oVirt: link:{URL_virt_product_docs}{URL_format}administration_guide#chap-Bookmarks[public bookmarks]
 //
 // Example URL that this resolves to
 // RHV:   https://access.redhat.com/documentation/en-us/red_hat_virtualization/4.4/html-single/administration_guide/index#chap-Bookmarks

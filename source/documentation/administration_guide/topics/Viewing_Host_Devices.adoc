@@ -8,7 +8,7 @@ For more information on the hardware requirements for direct device assignment, 
 
 For more information on configuring the host for direct device assignment, see xref:Configuring_a_Host_for_PCI_Passthrough_host_tasks[Configuring a Host for PCI Passthrough host tasks].
 
-For more information on attaching host devices to virtual machines, see link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#sect-host_devices[Host Devices] in the _Virtual Machine Management Guide_.
+For more information on attaching host devices to virtual machines, see link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#sect-host_devices[Host Devices] in the _Virtual Machine Management Guide_.
 
 .Procedure
 

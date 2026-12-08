@@ -11,10 +11,10 @@ Data from the {engine-name} is collected every minute and aggregated in hourly a
 
 Full sample scaling may require migrating the Data Warehouse to a separate virtual machine.
 
-* For Data Warehouse scaling instructions, see link:{URL_virt_product_docs}{URL_format}data_warehouse_guide/index#Changing_the_Data_Warehouse_Sampling_Scale[Changing the Data Warehouse Sampling Scale].
+* For Data Warehouse scaling instructions, see link:{URL_virt_product_docs}{URL_format}data_warehouse_guide#Changing_the_Data_Warehouse_Sampling_Scale[Changing the Data Warehouse Sampling Scale].
 * For instructions on migrating the Data Warehouse to or installing on a separate machine,
-see link:{URL_virt_product_docs}{URL_format}data_warehouse_guide/index#Migrating_Data_Warehouse_to_a_Separate_Machine_DWH_admin[Migrating Data Warehouse to a Separate Machine]
-and link:{URL_virt_product_docs}{URL_format}data_warehouse_guide/index#Installing_and_Configuring_Data_Warehouse_on_a_Separate_Machine_DWH_admin[Installing and Configuring Data Warehouse on a Separate Machine].
+see link:{URL_virt_product_docs}{URL_format}data_warehouse_guide#Migrating_Data_Warehouse_to_a_Separate_Machine_DWH_admin[Migrating Data Warehouse to a Separate Machine]
+and link:{URL_virt_product_docs}{URL_format}data_warehouse_guide#Installing_and_Configuring_Data_Warehouse_on_a_Separate_Machine_DWH_admin[Installing and Configuring Data Warehouse on a Separate Machine].
 
 [NOTE]
 ====

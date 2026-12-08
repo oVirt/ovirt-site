@@ -26,4 +26,4 @@ image::images/306.png[Adding a Device]
 You have added a USB policy to the USB Filter Editor. You need to export USB filter policies to the {virt-product-fullname} {engine-name} for them to take effect.
 
 .Additional resources
-* link:{URL_virt_product_docs}{URL_format}administration_guide/index#Exporting_a_USB_policy[Exporting a USB Policy]
+* link:{URL_virt_product_docs}{URL_format}administration_guide#Exporting_a_USB_policy[Exporting a USB Policy]

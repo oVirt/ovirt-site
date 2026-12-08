@@ -5,7 +5,7 @@
 [id="appe-Enumerated_Value_Translation"]
 = Enumerated Value Translation
 
-The API uses {virt-product-fullname} Query Language to perform search queries. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#chap-Searches[Searches] in the _Introduction to the Administration Portal_.
+The API uses {virt-product-fullname} Query Language to perform search queries. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide#chap-Searches[Searches] in the _Introduction to the Administration Portal_.
 
 Note that certain enumerated values in the API require a different search query when using the Query Language. The following tables provides a translation for these key enumerated values according to resource type.
 

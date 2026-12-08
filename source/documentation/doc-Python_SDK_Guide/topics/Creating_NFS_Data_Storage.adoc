@@ -8,7 +8,7 @@ The `storagedomains` collection contains all the storage domains in the environm
 
 [NOTE]
 ====
-The code provided in this example assumes that the remote NFS share has been pre-configured for use with {virt-product-fullname}. See the link:{URL_virt_product_docs}{URL_format}administration_guide/index#sect-preparing_and_adding_nfs_storage[_Administration Guide_] for more information on preparing NFS shares.
+The code provided in this example assumes that the remote NFS share has been pre-configured for use with {virt-product-fullname}. See the link:{URL_virt_product_docs}{URL_format}administration_guide#sect-preparing_and_adding_nfs_storage[_Administration Guide_] for more information on preparing NFS shares.
 ====
 
 .Creating NFS data storage

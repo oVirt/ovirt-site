@@ -12,7 +12,7 @@ image::images/RHVdashboard.png[Dashboard]
 [id="sect-Prerequisites"]
 == Prerequisites
 
-The Dashboard requires that Data Warehouse is installed and configured. See link:{URL_virt_product_docs}{URL_format}data_warehouse_guide/index#chap-Installing_and_Configuring_Data_Warehouse[Installing and Configuring Data Warehouse] in the _Data Warehouse Guide_.
+The Dashboard requires that Data Warehouse is installed and configured. See link:{URL_virt_product_docs}{URL_format}data_warehouse_guide#chap-Installing_and_Configuring_Data_Warehouse[Installing and Configuring Data Warehouse] in the _Data Warehouse Guide_.
 
 [id="sect-Global_Inventory"]
 == Global Inventory

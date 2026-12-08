@@ -71,7 +71,7 @@ Configure Engine on this host (Yes, No) [Yes]:
 +
 [IMPORTANT]
 ====
-Also see the "Next steps" in link:{URL_virt_product_docs}{URL_format}administration_guide/index#Installing-OVN-next-steps[Adding Open Virtual Network (OVN) as an External Network Provider] in the _Administration Guide_.
+Also see the "Next steps" in link:{URL_virt_product_docs}{URL_format}administration_guide#Installing-OVN-next-steps[Adding Open Virtual Network (OVN) as an External Network Provider] in the _Administration Guide_.
 ====
 +
 [source,terminal,subs="normal"]
@@ -81,7 +81,7 @@ Non-Default clusters may be configured with an OVN after installation.
 Configure ovirt-provider-ovn (Yes, No) [Yes]:
 ----
 +
-For more information on using OVN networks in {virt-product-fullname}, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#Adding_OVN_as_an_External_Network_Provider[Adding Open Virtual Network (OVN) as an External Network Provider] in the _Administration Guide_.
+For more information on using OVN networks in {virt-product-fullname}, see link:{URL_virt_product_docs}{URL_format}administration_guide#Adding_OVN_as_an_External_Network_Provider[Adding Open Virtual Network (OVN) as an External Network Provider] in the _Administration Guide_.
 
 . Optional: Allow `engine-setup` to configure a WebSocket Proxy server for allowing users to connect to virtual machines through the `noVNC` console:
 +
@@ -146,7 +146,7 @@ endif::SM_localDB_deploy[]
 ----
 Configure VM Console Proxy on this host (Yes, No) [Yes]:
 ----
-Additional configuration is required on the client machine to use this feature. See link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#Opening_a_Serial_Console_to_a_Virtual_Machine[Opening a Serial Console to a Virtual Machine] in the _Virtual Machine Management Guide_.
+Additional configuration is required on the client machine to use this feature. See link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#Opening_a_Serial_Console_to_a_Virtual_Machine[Opening a Serial Console to a Virtual Machine] in the _Virtual Machine Management Guide_.
 
 . Press `Enter` to accept the automatically detected host name, or enter an alternative host name and press `Enter`. Note that the automatically detected host name may be incorrect if you are using virtual hosts.
 +
@@ -355,7 +355,7 @@ Please choose Data Warehouse sampling scale:
 (2) Full
 (1, 2)[1]:
 ----
-`Full` uses the default values for the data storage settings listed in the link:{URL_virt_product_docs}{URL_format}data_warehouse_guide/index#Application_Settings_for_the_Data_Warehouse_service_in_ovirt-engine-dwhd_file[_Data Warehouse Guide_] (recommended when Data Warehouse is installed on a remote server).
+`Full` uses the default values for the data storage settings listed in the link:{URL_virt_product_docs}{URL_format}data_warehouse_guide#Application_Settings_for_the_Data_Warehouse_service_in_ovirt-engine-dwhd_file[_Data Warehouse Guide_] (recommended when Data Warehouse is installed on a remote server).
 +
 `Basic` reduces the values of `DWH_TABLES_KEEP_HOURLY` to `720` and `DWH_TABLES_KEEP_DAILY` to `0`, easing the load on the {engine-name} machine. Use `Basic` when the {engine-name} and Data Warehouse are installed on the same machine.
 endif::SM_localDB_deploy[]

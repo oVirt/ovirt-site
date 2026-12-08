@@ -8,7 +8,6 @@ You can define a password file (for example `passwords.yml`) to store the {engin
 
 [source,terminal,subs="normal"]
 ----
----
 # This file is in plain text, if you want to
 # encrypt this file, please execute following command:
 #
@@ -32,9 +31,8 @@ In these examples the Ansible playbooks to fail over and fail back are named `dr
 
 Create the  following Ansible playbook to failover the environment:
 
-[source,terminal,subs="normal"]
+[source,yaml]
 ----
----
 - name: Failover RHV
   hosts: localhost
   connection: local
@@ -51,9 +49,8 @@ Create the  following Ansible playbook to failover the environment:
 
 Create the  following Ansible playbook to failback the environment:
 
-[source,terminal,subs="normal"]
+[source,yaml]
 ----
----
 - name: Failback RHV
   hosts: localhost
   connection: local

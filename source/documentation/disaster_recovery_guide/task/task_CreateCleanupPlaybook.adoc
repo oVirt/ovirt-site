@@ -8,7 +8,6 @@ The Ansible playbook to clean the primary site is named `dr-cleanup.yml` in this
 
 [source,yaml]
 ----
----
 - name: clean RHV
   hosts: localhost
   connection: local

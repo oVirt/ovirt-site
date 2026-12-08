@@ -41,9 +41,9 @@ endif::[]
 +
 For detailed installation instructions, see link:{URL_rhel_docs_latest}html/performing_a_standard_rhel_installation/index.html[_Performing a standard {enterprise-linux-shortname} installation_].
 +
-The server must meet the minimum link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_standalone_manager_with_remote_databases/index#hardware-requirements_SM_remoteDB_deploy[{engine-name} requirements].
+The server must meet the minimum link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_standalone_manager_with_remote_databases#hardware-requirements_SM_remoteDB_deploy[{engine-name} requirements].
 
-. Enable the correct repositories on each database server. For detailed instructions, see link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_standalone_manager_with_local_databases/index#Enabling_the_Red_Hat_Virtualization_Manager_Repositories_install_RHVM[Enabling the {virt-product-fullname} {engine-name} Repositories] for {virt-product-fullname} 4.4.
+. Enable the correct repositories on each database server. For detailed instructions, see link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_standalone_manager_with_local_databases#Enabling_the_Red_Hat_Virtualization_Manager_Repositories_install_RHVM[Enabling the {virt-product-fullname} {engine-name} Repositories] for {virt-product-fullname} 4.4.
 +
 Updates to the {virt-product-fullname} {engine-name} are released through the Content Delivery Network.
 

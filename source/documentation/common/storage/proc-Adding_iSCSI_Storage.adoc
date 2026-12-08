@@ -65,6 +65,6 @@ When using the REST API `iscsilogin` method to log in, you must use the iscsi de
 .. Select the *Discard After Delete* check box to enable the discard after delete option. This option can be edited after the domain is created. This option is only available to block storage domains.
 . Click btn:[OK].
 
-If you have configured multiple storage connection paths to the same target, follow the procedure in link:{URL_virt_product_docs}{URL_format}administration_guide/index#Configuring_iSCSI_Multipathing[Configuring iSCSI Multipathing] to complete iSCSI bonding.
+If you have configured multiple storage connection paths to the same target, follow the procedure in link:{URL_virt_product_docs}{URL_format}administration_guide#Configuring_iSCSI_Multipathing[Configuring iSCSI Multipathing] to complete iSCSI bonding.
 
-If you want to migrate your current storage network to an iSCSI bond, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#Migrating_a_logical_network_to_an_iscsi_bond[Migrating a Logical Network to an iSCSI Bond].
+If you want to migrate your current storage network to an iSCSI bond, see link:{URL_virt_product_docs}{URL_format}administration_guide#Migrating_a_logical_network_to_an_iscsi_bond[Migrating a Logical Network to an iSCSI Bond].

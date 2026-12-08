@@ -12,7 +12,7 @@ image::images/RHVdashboard.png[Dashboard]
 [id="sect-Prerequisites"]
 == Prerequisites
 
-The Dashboard requires that Data Warehouse is installed and configured. See link:{URL_virt_product_docs}{URL_format}data_warehouse_guide/index#chap-Installing_and_Configuring_Data_Warehouse[Installing and Configuring Data Warehouse] in the _Data Warehouse Guide_.
+The Dashboard requires that Data Warehouse is installed and configured. See link:{URL_virt_product_docs}{URL_format}data_warehouse_guide#chap-Installing_and_Configuring_Data_Warehouse[Installing and Configuring Data Warehouse] in the _Data Warehouse Guide_.
 
 [id="sect-Global_Inventory"]
 == Global Inventory
@@ -56,8 +56,8 @@ The title shows the number of a type of resource and their status is displayed b
 
 * *Virtual Machines*: The search is limited to virtual machines that are down, not responding, or rebooting.
 
-|images:images/Dashboard_Alert.png[title="Alert icon"] |Shows the number of events with an alert status. Clicking on the icon navigates to *Events* with the search limited to events with the severity of alert.
-|images:images/Dashboard_Error.png[title="Error icon"] |Shows the number of events with an error status. Clicking on the icon navigates to *Events* with the search limited to events with the severity of error.
+|image:images/Dashboard_Alert.png[title="Alert icon"] |Shows the number of events with an alert status. Clicking on the icon navigates to *Events* with the search limited to events with the severity of alert.
+|image:images/Dashboard_Error.png[title="Error icon"] |Shows the number of events with an error status. Clicking on the icon navigates to *Events* with the search limited to events with the severity of error.
 |===
 
 [id="sect-Global_Utilization"]

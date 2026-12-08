@@ -45,7 +45,7 @@ The standalone {engine-name} is only highly available when managed externally. F
 
 .Procedure
 
-. Install and configure the {virt-product-fullname} {engine-name}. See link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_standalone_manager_with_local_databases/index#[_Installing {virt-product-fullname} as a standalone {engine-name} with local databases_].
+. Install and configure the {virt-product-fullname} {engine-name}. See link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_standalone_manager_with_local_databases#[_Installing {virt-product-fullname} as a standalone {engine-name} with local databases_].
 
 . Install the hosts in each site and add them to the cluster. See link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_standalone_manager_with_local_databases/#Installing_Hosts_for_RHV_SM_localDB_deploy[Installing Hosts for {virt-product-fullname}] in _Installing {virt-product-fullname} as a standalone {engine-name} with local databases_.
 

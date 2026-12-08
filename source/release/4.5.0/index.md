@@ -100,7 +100,7 @@ To learn about features introduced before 4.5.0, see the
    1. If a certificate is going to expire in the upcoming 120 days, then WARNING event is raised in the audit log
    2. If a certificate is going to expired in the upcoming 30 days, then ALERT event is raised in the audit log
 
-   This checks for internal oVirt certificates (for example certificate for oVirt Engine &lt;-&gt; hypervisor communication), but it doesn't check for custom certificates configured for HTTPS access to oVirt Engine as configured according to [https://ovirt.org/documentation/administration_guide/index#Replacing_the_Manager_CA_Certificate](https://ovirt.org/documentation/administration_guide/index#Replacing_the_Manager_CA_Certificate)
+   This checks for internal oVirt certificates (for example certificate for oVirt Engine &lt;-&gt; hypervisor communication), but it doesn't check for custom certificates configured for HTTPS access to oVirt Engine as configured according to [https://ovirt.org/documentation/administration_guide#Replacing_the_Manager_CA_Certificate](https://ovirt.org/documentation/administration_guide#Replacing_the_Manager_CA_Certificate)
  - [BZ 2015093](https://bugzilla.redhat.com/show_bug.cgi?id=2015093) **[RFE] Implement hypervisors core dump related configuration to work on EL8 and EL9**
 
    oVirt 4.5 has moved from abrt to systemd-coredump to gather crash dumps on the hypervisors

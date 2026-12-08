@@ -6,7 +6,7 @@
 
 [CAUTION]
 ====
-This information is provided for advanced system administrators who need to update hosts manually, but {org-fullname} does not support this method. The procedure described in this topic does not include important steps, including certificate renewal, assuming advanced knowledge of such information. {org-fullname} supports updating hosts using the Administration Portal. For details, see  link:{URL_virt_product_docs}{URL_format}administration_guide/index#Updating_Individual_Hosts_admin[Updating individual hosts] or link:{URL_virt_product_docs}{URL_format}administration_guide/index#Updating_all_hosts_in_a_cluster_admin[Updating all hosts in a cluster] in the _Administration Guide_.
+This information is provided for advanced system administrators who need to update hosts manually, but {org-fullname} does not support this method. The procedure described in this topic does not include important steps, including certificate renewal, assuming advanced knowledge of such information. {org-fullname} supports updating hosts using the Administration Portal. For details, see  link:{URL_virt_product_docs}{URL_format}administration_guide#Updating_Individual_Hosts_admin[Updating individual hosts] or link:{URL_virt_product_docs}{URL_format}administration_guide#Updating_all_hosts_in_a_cluster_admin[Updating all hosts in a cluster] in the _Administration Guide_.
 ====
 
 You can use the `dnf` command to update your hosts. Update your systems regularly, to ensure timely application of security and bug fixes.

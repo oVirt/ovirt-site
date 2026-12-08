@@ -39,7 +39,7 @@ ifdef::SHE_upgrade[]
 In an environment with multiple highly available self-hosted engine nodes, you need to detach the storage domain hosting the version 4.3 {engine-name} after upgrading the {engine-name} to 4.4. Use a dedicated storage domain for the 4.4 self-hosted engine deployment.
 ====
 endif::SHE_upgrade[]
-* If you use an external CA to sign HTTPS certificates, follow the steps in link:{URL_virt_product_docs}{URL_format}administration_guide/index#Replacing_the_Manager_CA_Certificate[Replacing the {virt-product-fullname} {engine-name} CA Certificate] in the _Administration Guide_. The backup and restore include the 3rd-party certificate, so you should be able to log in to the Administration portal after the upgrade. Ensure the CA certificate is added to system-wide trust stores of all clients to ensure the foreign menu of virt-viewer works. See link:https://bugzilla.redhat.com/show_bug.cgi?id=1313379[BZ#1313379] for more information.
+* If you use an external CA to sign HTTPS certificates, follow the steps in link:{URL_virt_product_docs}{URL_format}administration_guide#Replacing_the_Manager_CA_Certificate[Replacing the {virt-product-fullname} {engine-name} CA Certificate] in the _Administration Guide_. The backup and restore include the 3rd-party certificate, so you should be able to log in to the Administration portal after the upgrade. Ensure the CA certificate is added to system-wide trust stores of all clients to ensure the foreign menu of virt-viewer works. See link:https://bugzilla.redhat.com/show_bug.cgi?id=1313379[BZ#1313379] for more information.
 
 [NOTE]
 ====
@@ -92,7 +92,7 @@ If you want to reuse the self-hosted engine virtual machine to deploy the {virt-
 ====
 If any of the hosts report the `detail` field as `Up`, log in to that specific host and shut it down with the `hosted-engine --vm-shutdown` command.
 ====
-. Install {hypervisor-shortname} 4.4 or {enterprise-linux} 8.6 on the existing node currently running the {engine-name} virtual machine to use it as the self-hosted engine deployment host. See link:{URL_virt_product_docs}{URL_format}/installing_{URL_product_virt}_as_a_self-hosted_engine_using_the_command_line/index#Installing_the_self-hosted_engine_deployment_host_SHE_cli_deploy[Installing the Self-hosted Engine Deployment Host] for more information.
+. Install {hypervisor-shortname} 4.4 or {enterprise-linux} 8.6 on the existing node currently running the {engine-name} virtual machine to use it as the self-hosted engine deployment host. See link:{URL_virt_product_docs}{URL_format}/installing_{URL_product_virt}_as_a_self-hosted_engine_using_the_command_line#Installing_the_self-hosted_engine_deployment_host_SHE_cli_deploy[Installing the Self-hosted Engine Deployment Host] for more information.
 +
 [NOTE]
 ====
@@ -130,7 +130,7 @@ To run the deployment script using `tmux`, enter the `tmux` command before you r
 +
 The deployment script automatically disables global maintenance mode and calls the HA agent to start the self-hosted engine virtual machine. The upgraded host with the 4.4 self-hosted engine reports that HA mode is active, but the other hosts report that global maintenance mode is still enabled as they are still connected to the old self-hosted engine storage.
 
-. Detach the storage domain that hosts the {engine-name} 4.3 machine. For details, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#Detaching_a_storage_domain[Detaching a Storage Domain from a Data Center] in the _Administration Guide_.
+. Detach the storage domain that hosts the {engine-name} 4.3 machine. For details, see link:{URL_virt_product_docs}{URL_format}administration_guide#Detaching_a_storage_domain[Detaching a Storage Domain from a Data Center] in the _Administration Guide_.
 
 . Log in to the {engine-name} virtual machine and shut down the engine service.
 +
@@ -162,13 +162,13 @@ endif::local_database_upgrade,remote_database_upgrade[]
 ifdef::rhv-doc[]
 . Ensure the {engine-name} has the correct repositories enabled. For the list of required repositories, see
 ifdef::local_database_upgrade[]
-link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_standalone_manager_with_local_databases/index#Enabling_the_Red_Hat_Virtualization_Manager_Repositories_install_RHVM[Enabling the {virt-product-fullname} {engine-name} Repositories] for {virt-product-fullname} 4.4.
+link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_standalone_manager_with_local_databases#Enabling_the_Red_Hat_Virtualization_Manager_Repositories_install_RHVM[Enabling the {virt-product-fullname} {engine-name} Repositories] for {virt-product-fullname} 4.4.
 endif::local_database_upgrade[]
 ifdef::remote_database_upgrade[]
-link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_standalone_manager_with_remote_databases/index#Enabling_the_Red_Hat_Virtualization_Manager_Repositories_install_RHVM[Enabling the {virt-product-fullname} {engine-name} Repositories] for {virt-product-fullname} 4.4.
+link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_standalone_manager_with_remote_databases#Enabling_the_Red_Hat_Virtualization_Manager_Repositories_install_RHVM[Enabling the {virt-product-fullname} {engine-name} Repositories] for {virt-product-fullname} 4.4.
 endif::remote_database_upgrade[]
 ifdef::SHE_upgrade[]
-link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_self-hosted_engine_using_the_command_line/index#Enabling_the_Red_Hat_Virtualization_Manager_Repositories_install_RHVM[Enabling the {virt-product-fullname} {engine-name} Repositories] for {virt-product-fullname} 4.4.
+link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_self-hosted_engine_using_the_command_line#Enabling_the_Red_Hat_Virtualization_Manager_Repositories_install_RHVM[Enabling the {virt-product-fullname} {engine-name} Repositories] for {virt-product-fullname} 4.4.
 endif::SHE_upgrade[]
 +
 Updates to the {virt-product-fullname} {engine-name} are released through the Content Delivery Network.
@@ -183,7 +183,7 @@ endif::rhv-doc[]
 +
 [NOTE]
 ====
-The `ovirt-engine-extension-aaa-ldap` is deprecated. For new installations, use Red Hat Single Sign On. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#Configuring_Red_Hat_SSO[Installing and Configuring Red Hat Single Sign-On] in the _Administration Guide_.
+The `ovirt-engine-extension-aaa-ldap` is deprecated. For new installations, use Red Hat Single Sign On. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide#Configuring_Red_Hat_SSO[Installing and Configuring Red Hat Single Sign-On] in the _Administration Guide_.
 ====
 +
 [NOTE]

@@ -351,7 +351,7 @@ Please specify the full shared storage connection path to use (example: host:/pa
 If needed, specify additional mount options for the connection to the hosted-engine storage domain []:
 ----
 +
-* For Fibre Channel, select a LUN from the auto-detected list. The host bus adapters must be configured and connected, and the LUN must not contain any existing data. To reuse an existing LUN, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#Reusing_LUNs[Reusing LUNs] in the _Administration Guide_.
+* For Fibre Channel, select a LUN from the auto-detected list. The host bus adapters must be configured and connected, and the LUN must not contain any existing data. To reuse an existing LUN, see link:{URL_virt_product_docs}{URL_format}administration_guide#Reusing_LUNs[Reusing LUNs] in the _Administration Guide_.
 +
 ----
 The following luns have been found on the requested target:
@@ -372,9 +372,9 @@ Please specify the size of the VM disk in GB: [50]:
 +
 When the deployment completes successfully, one data center, cluster, host, storage domain, and the {engine-name} virtual machine are already running. You can log in to the Administration Portal to add any other resources.
 
-. Optional: Install and configure Red Hat Single Sign On so that you can add additional users to the environment. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#Configuring_Red_Hat_SSO[Installing and Configuring Red Hat Single Sign-On] in the _Administration Guide_.
+. Optional: Install and configure Red Hat Single Sign On so that you can add additional users to the environment. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide#Configuring_Red_Hat_SSO[Installing and Configuring Red Hat Single Sign-On] in the _Administration Guide_.
 . Optional: Deploy Grafana so you can monitor and display reports from your {virt-product-shortname} environment.
-For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#configuring_grafana[Configuring Grafana] in the _Administration Guide_.
+For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide#configuring_grafana[Configuring Grafana] in the _Administration Guide_.
 
 The {engine-name} virtual machine, the host running it, and the self-hosted engine storage domain are flagged with a gold crown in the Administration Portal.
 

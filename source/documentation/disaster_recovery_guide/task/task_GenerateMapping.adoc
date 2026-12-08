@@ -16,7 +16,6 @@ In this example the Ansible playbook is named `dr-rhv-setup.yml`, and is execute
 +
 [source,yaml]
 ----
----
 - name: Generate mapping
   hosts: localhost
   connection: local

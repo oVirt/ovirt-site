@@ -17,7 +17,7 @@ If an exclamation point appears next to the virtual machine, a snapshot deletion
 +
 [NOTE]
 ====
-The virtual machine shutdown *Reason* field will only appear if it has been enabled in the cluster settings. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#sect-Cluster_Tasks[Explanation of Settings and Controls in the New Cluster and Edit Cluster Windows] in the _Administration Guide_.
+The virtual machine shutdown *Reason* field will only appear if it has been enabled in the cluster settings. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide#sect-Cluster_Tasks[Explanation of Settings and Controls in the New Cluster and Edit Cluster Windows] in the _Administration Guide_.
 ====
 +
 . Click btn:[OK] in the *Shut down Virtual Machine(s)* confirmation window.

@@ -129,7 +129,7 @@ After unbinding the GPU from host kernel driver, you can add it to the virtual m
 
 .Procedure
 
-. Follow the steps in link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#Adding_Host_Devices_to_a_Virtual_Machine[Adding a Host Device to a Virtual Machine] in the _Virtual Machine Management Guide_.
+. Follow the steps in link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#Adding_Host_Devices_to_a_Virtual_Machine[Adding a Host Device to a Virtual Machine] in the _Virtual Machine Management Guide_.
 . Run the virtual machine and log in to it.
 . Install the NVIDIA GPU driver on the virtual machine.
 . Verify that the correct kernel driver is in use for the GPU with the [command]`lspci -nnk` command. For example:
@@ -201,7 +201,7 @@ The GPU is now assigned to the virtual machine.
 [id='related-information']
 == Removing a host GPU from a virtual machine
 
-* For information on removing a host GPU from a virtual machine, see link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#Removing_Host_Devices_from_a_Virtual_Machine[Removing Host Devices from a Virtual Machine] in the _Virtual Machine Management Guide_.
+* For information on removing a host GPU from a virtual machine, see link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#Removing_Host_Devices_from_a_Virtual_Machine[Removing Host Devices from a Virtual Machine] in the _Virtual Machine Management Guide_.
 ////
 // The following line is necessary to allow assemblies be included in other
 // assemblies. It restores the `context` variable to its previous state.

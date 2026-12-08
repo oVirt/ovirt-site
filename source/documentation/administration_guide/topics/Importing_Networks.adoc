@@ -15,4 +15,4 @@ To use networks from an Open Virtual Network (OVN), register the provider with t
 . Optional: Clear the *Allow All* check box to prevent that network from being available to all users.
 . Click *Import*.
 
-The selected networks are imported into the target data center and can be attached to virtual machines. See link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#Adding_a_Network_Interface[Adding a New Network Interface] in the _Virtual Machine Management Guide_ for more information.
+The selected networks are imported into the target data center and can be attached to virtual machines. See link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#Adding_a_Network_Interface[Adding a New Network Interface] in the _Virtual Machine Management Guide_ for more information.

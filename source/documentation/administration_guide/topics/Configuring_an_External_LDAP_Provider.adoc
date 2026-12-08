@@ -4,7 +4,7 @@
 
 [NOTE]
 ====
-The `ovirt-engine-extension-aaa-ldap` is deprecated. For new installations, use Red Hat Single Sign On. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#Configuring_Red_Hat_SSO[Installing and Configuring Red Hat Single Sign-On] in the _Administration Guide_.
+The `ovirt-engine-extension-aaa-ldap` is deprecated. For new installations, use Red Hat Single Sign On. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide#Configuring_Red_Hat_SSO[Installing and Configuring Red Hat Single Sign-On] in the _Administration Guide_.
 ====
 
 The *ovirt-engine-extension-aaa-ldap* extension allows users to customize their external directory setup easily. The *ovirt-engine-extension-aaa-ldap* extension supports many different LDAP server types, and an interactive setup script is provided to assist you with the setup for most LDAP types.
@@ -132,7 +132,7 @@ Enter search user password:
 Please enter base DN (dc=redhat,dc=com) [dc=redhat,dc=com]: _ou=department-1,dc=redhat,dc=com_
 ----
 +
-. Select `Yes` if you intend to configure single sign-on for virtual machines. Note that the feature cannot be used with single sign-on to the Administration Portal feature. The script reminds you that the profile name must match the domain name. You will still need to follow the instructions in link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#sect-Configuring_Single_Sign-On_for_Virtual_Machines[Configuring Single Sign-On for Virtual Machines] in the _Virtual Machine Management Guide_.
+. Select `Yes` if you intend to configure single sign-on for virtual machines. Note that the feature cannot be used with single sign-on to the Administration Portal feature. The script reminds you that the profile name must match the domain name. You will still need to follow the instructions in link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#sect-Configuring_Single_Sign-On_for_Virtual_Machines[Configuring Single Sign-On for Virtual Machines] in the _Virtual Machine Management Guide_.
 +
 [source,terminal,subs="normal"]
 ----

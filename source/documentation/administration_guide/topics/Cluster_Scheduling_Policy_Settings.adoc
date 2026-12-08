@@ -2,7 +2,7 @@
 [id="Cluster_Scheduling_Policy_Settings"]
 = Scheduling Policy Settings Explained
 
-Scheduling policies allow you to specify the usage and distribution of virtual machines between available hosts. Define the scheduling policy to enable automatic load balancing across the hosts in a cluster. Regardless of the scheduling policy, a virtual machine will not start on a host with an overloaded CPU. By default, a host's CPU is considered overloaded if it has a load of more than 80% for 2 minutes, but these values can be changed using scheduling policies. See link:{URL_virt_product_docs}{URL_format}administration_guide/index#sect-Scheduling_Policies[Scheduling Policies] in the _Administration Guide_ for more information.
+Scheduling policies allow you to specify the usage and distribution of virtual machines between available hosts. Define the scheduling policy to enable automatic load balancing across the hosts in a cluster. Regardless of the scheduling policy, a virtual machine will not start on a host with an overloaded CPU. By default, a host's CPU is considered overloaded if it has a load of more than 80% for 2 minutes, but these values can be changed using scheduling policies. See link:{URL_virt_product_docs}{URL_format}administration_guide#sect-Scheduling_Policies[Scheduling Policies] in the _Administration Guide_ for more information.
 
 [id="Cluster-General"]
 .Scheduling Policy Tab Properties
@@ -65,7 +65,7 @@ You can add this property to the *power_saving* and *evenly_distributed* policie
 |*Enable HA Reservation* |Enable the {engine-name} to monitor cluster capacity for highly available virtual machines. The {engine-name} ensures that appropriate capacity exists within a cluster for virtual machines designated as highly available to migrate in the event that their existing host fails unexpectedly.
 |*Serial Number Policy* a|Configure the policy for assigning serial numbers to each new virtual machine in the cluster:
 
-* *System Default*: Use the system-wide defaults in the {engine-name} database. To configure these defaults, link:{URL_virt_product_docs}{URL_format}administration_guide/index#sect-the_engine_configuration_tool[use the engine configuration tool] to set the values of the `DefaultSerialNumberPolicy` and `DefaultCustomSerialNumber`. These key-value pairs are saved in the `vdc_options` table of the {engine-name} database.
+* *System Default*: Use the system-wide defaults in the {engine-name} database. To configure these defaults, link:{URL_virt_product_docs}{URL_format}administration_guide#sect-the_engine_configuration_tool[use the engine configuration tool] to set the values of the `DefaultSerialNumberPolicy` and `DefaultCustomSerialNumber`. These key-value pairs are saved in the `vdc_options` table of the {engine-name} database.
 +
 For `DefaultSerialNumberPolicy`:
 +

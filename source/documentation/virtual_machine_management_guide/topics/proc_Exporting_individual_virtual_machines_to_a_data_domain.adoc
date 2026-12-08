@@ -43,4 +43,4 @@ When you move a disk from one type of data domain another, the disk format chang
 The virtual machine appears with an *Image Locked* status while it is exported. Depending on the size of your virtual machine hard disk images, and your storage hardware, this can take up to an hour. Click the *Events* tab to view  progress. When complete, the virtual machine has been exported to the data domain and appears in the list of virtual machines.
 
 .Additional resources
-* link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#Creating_a_Virtual_Machine_Based_on_a_Template[Creating a Virtual Machine Based on a Template] in the _Virtual Machine Management Guide_
+* link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#Creating_a_Virtual_Machine_Based_on_a_Template[Creating a Virtual Machine Based on a Template] in the _Virtual Machine Management Guide_

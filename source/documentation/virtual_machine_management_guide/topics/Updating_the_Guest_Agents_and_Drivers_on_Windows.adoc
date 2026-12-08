@@ -20,7 +20,7 @@ C:\WINDOWS\system32>netsh dump > filename.txt
 +
 The `virtio-win___version__.iso` file is located in `/usr/share/virtio-win/` on the {engine-name} machine.
 
-. Upload the ISO file to a data domain. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide/index#Uploading_Images_to_a_Data_Storage_Domain_storage_tasks[Uploading Images to a Data Storage Domain] in the _Administration Guide_.
+. Upload the ISO file to a data domain. For more information, see link:{URL_virt_product_docs}{URL_format}administration_guide#Uploading_Images_to_a_Data_Storage_Domain_storage_tasks[Uploading Images to a Data Storage Domain] in the _Administration Guide_.
 
 . In the Administration or VM Portal, if the virtual machine is running, use the *Change CD* drop-down list to attach the virtio-win___version__.iso file to each of your virtual machines. If the virtual machine is powered off, click the btn:[Run Once] button and attach the ISO as a CD.
 

@@ -77,7 +77,6 @@ For most users, no changes are needed. The role automatically:
 
 [source,yaml,subs="+quotes"]
 ----
----
 - hosts: localhost
   connection: local
   become: true

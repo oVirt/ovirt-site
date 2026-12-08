@@ -25,8 +25,8 @@ include::common/install/proc_installing-a-vdsm-hook.adoc[leveloffset=+1]
 [role="_additional-resources"]
 .Additional resources
 
-* link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_self-hosted_engine_using_the_command_line/index#Enabling_the_RHVH_repository_SHE_cli_deploy[Enabling the {hypervisor-fullname} Repository]
-* link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_self-hosted_engine_using_the_command_line/index#Enabling_the_Red_Hat_Enterprise_Linux_Host_Repositories_SHE_cli_deploy[Enabling the {enterprise-linux-host-fullname} Repositories]
+* link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_self-hosted_engine_using_the_command_line#Enabling_the_RHVH_repository_SHE_cli_deploy[Enabling the {hypervisor-fullname} Repository]
+* link:{URL_virt_product_docs}{URL_format}installing_{URL_product_virt}_as_a_self-hosted_engine_using_the_command_line#Enabling_the_Red_Hat_Enterprise_Linux_Host_Repositories_SHE_cli_deploy[Enabling the {enterprise-linux-host-fullname} Repositories]
 
 include::topics/Supported_VDSM_events.adoc[leveloffset=+1]
 

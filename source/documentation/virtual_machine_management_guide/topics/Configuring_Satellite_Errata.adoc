@@ -35,6 +35,6 @@ The Katello agent is deprecated and will be removed in a future Satellite versio
 
 .Additional resources
 
-* link:{URL_virt_product_docs}{URL_format}administration_guide/index#Configuring_Satellite_Errata_Management_for_a_Host[Setting up Satellite errata viewing for a host] in the _Administration Guide_
-* link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#Installing_the_Guest_Agents_and_Drivers_on_Red_Hat_Enterprise_Linux[Installing the Guest Agents, Tools, and Drivers on Linux] in the _Virtual Machine Management Guide_ for {enterprise-linux} virtual machines.
-* link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide/index#Installing_the_Guest_Agents_and_Drivers_on_Windows[Installing the Guest Agents, Tools, and Drivers on Windows] in the _Virtual Machine Management Guide_ for Windows virtual machines.
+* link:{URL_virt_product_docs}{URL_format}administration_guide#Configuring_Satellite_Errata_Management_for_a_Host[Setting up Satellite errata viewing for a host] in the _Administration Guide_
+* link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#Installing_the_Guest_Agents_and_Drivers_on_Red_Hat_Enterprise_Linux[Installing the Guest Agents, Tools, and Drivers on Linux] in the _Virtual Machine Management Guide_ for {enterprise-linux} virtual machines.
+* link:{URL_virt_product_docs}{URL_format}virtual_machine_management_guide#Installing_the_Guest_Agents_and_Drivers_on_Windows[Installing the Guest Agents, Tools, and Drivers on Windows] in the _Virtual Machine Management Guide_ for Windows virtual machines.

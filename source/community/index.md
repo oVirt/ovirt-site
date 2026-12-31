@@ -84,17 +84,6 @@ Reporting issues is one of the most valuable ways you can contribute! Ideas for 
 - [oVirt Documentation issues](https://github.com/oVirt/ovirt-site/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation)
 - Security issues follow a [special reporting procedure](/community/security.html).
 
-## Monitor security reports for oVirt Node
-
-oVirt Node contains hundreds of packages: some of them may be affected by vulnerabilities which may have critical impact.
-You can help keeping oVirt Node secure by monitoring [security reports](https://access.redhat.com/security/security-updates/cve)
-and open [oVirt Node issue trackers](https://github.com/oVirt/ovirt-node-ng-image/issues).
-
-Once the tracker is open you can help monitoring progress of the security fix.
-Look at [existing security reports in oVirt Node](https://github.com/oVirt/ovirt-node-ng-image/issues?q=is%3Aissue+is%3Aopen+label%3Asecurity)
-and check corresponding package on [CentOS Stream 9 Koji](https://kojihub.stream.centos.org/koji/packages).
-If a fix for the CVE is available, update the tracker issue accordingly.
-
 ## Participate in the oVirt infrastructure
 
 Our project infrastructure can always benefit from extra people, hardware and network bandwidth.

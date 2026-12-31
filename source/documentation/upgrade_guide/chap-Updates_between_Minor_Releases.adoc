@@ -16,13 +16,6 @@ If upgrading from version 4.4.9 to a later version fails on {hypervisor-shortnam
 ====
 endif::rhv-doc[]
 
-ifdef::ovirt-doc[]
-[NOTE]
-====
-If upgrading from version 4.4.9 to a later version fails on {hypervisor-shortname}, run the `dnf reinstall ovirt-node-ng-image-update` command to fix the issue.
-====
-endif::ovirt-doc[]
-
 ifdef::rhv-doc[]
 
 include::common/upgrade/snip-upgrade_considerations.adoc[leveloffset=+1]

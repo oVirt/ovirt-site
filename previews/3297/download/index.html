@@ -139,6 +139,7 @@
 <ul>
   <li>Red Hat Enterprise Linux 9 (or similar)</li>
   <li>Red Hat Enterprise Linux 10 (or similar)</li>
+  <li>oVirt Node based on CentOS Stream 9</li>
   <li>CentOS Stream 9</li>
   <li>CentOS Stream 10</li>
 </ul>
@@ -167,12 +168,35 @@ Once you install a second Host, the Engine Virtual Machine will be highly availa
 
 <p><a href="/ovirt-site/previews/3297/download/alternate_downloads.html">Alternate download options</a></p>
 
-<p>oVirt supports <a href="/ovirt-site/previews/3297/documentation/installing_ovirt_as_a_self-hosted_engine_using_the_command_line#Installing_Hosts_for_RHV_SHE_cli_deploy">Hosts</a>
-based on a standard Enterprise Linux installation (such as CentOS Stream or RHEL).</p>
+<p>oVirt supports two types of <a href="/ovirt-site/previews/3297/documentation/installing_ovirt_as_a_self-hosted_engine_using_the_command_line#Installing_Hosts_for_RHV_SHE_cli_deploy">Hosts</a>:</p>
 
-<p><a href="/ovirt-site/previews/3297/download/node.html">oVirt Node</a> is deprecated and no longer built; use an Enterprise Linux Host instead.</p>
+<ul>
+  <li><a href="/ovirt-site/previews/3297/download/node.html">oVirt Node</a> and</li>
+  <li><a href="/ovirt-site/previews/3297/documentation/installing_ovirt_as_a_self-hosted_engine_using_the_command_line#Red_Hat_Enterprise_Linux_hosts_SHE_cli_deploy">Enterprise Linux (such as CentOS Stream or RHEL)</a></li>
+</ul>
 
-<h4 id="setup-a-host">Setup a Host</h4>
+<p>Depending on your environment requirements, you may want to use only oVirt Nodes, only EL Hosts, or both.</p>
+
+<h4 id="download-ovirt-node">Download oVirt Node</h4>
+
+<p><a href="/ovirt-site/previews/3297/download/node.html">oVirt Node</a> is a minimal operating system based on CentOS that is designed to provide a simple method for setting up a
+physical machine to act as a hypervisor in an oVirt environment.</p>
+
+<ol class="instructions">
+  <li>
+    <p>Download the oVirt Node Installation ISO (current stable is <a href="https://resources.ovirt.org/pub/ovirt-4.5/iso/ovirt-node-ng-installer/">oVirt Node 4.5 - Stable Release - Installation ISO</a>)</p>
+  </li>
+  <li>
+    <p>Write the oVirt Node Installation ISO disk image to a USB, CD, or DVD.</p>
+  </li>
+  <li>
+    <p>Boot your physical machine from that media and install the oVirt Node minimal operating system.</p>
+  </li>
+</ol>
+
+<h4 id="or-setup-a-host">Or Setup a Host</h4>
+
+<p>Instead of or in addition to oVirt Node, you can use a standard Enterprise Linux installation as a Host.</p>
 
 <p>An Enterprise Linux Host (such as CentOS or RHEL), also known as an EL-based hypervisor or EL-based Host, is a standard
 basic installation of an Enterprise Linux operating system on a physical server upon which the hypervisor
@@ -207,7 +231,7 @@ packages are installed.</p>
 <p>Once the Engine is installed, you must install at least one additional Host for advanced features like migration
 and high-availability.</p>
 
-<p>Once you have installed additional Hosts, use the oVirt Administration Portal to add them to the Engine.
+<p>Once you have installed additional oVirt Nodes or EL Hosts, use the oVirt Administration Portal to add them to the Engine.
 Navigate to Compute → Hosts → New and enter the Host details. See
 <a href="/ovirt-site/previews/3297/documentation/installing_ovirt_as_a_self-hosted_engine_using_the_command_line#Adding_standard_hosts_to_the_Manager_SHE_cli_deploy">Adding a Host to the oVirt Engine</a> for detailed instructions.</p>
 

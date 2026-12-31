@@ -18,13 +18,14 @@ During the development of the next oVirt release, patches are being verified usi
 
 We also have [oVirt System Tests](https://github.com/oVirt/ovirt-system-tests) for gating but haven't integrated them into GitHub Actions yet.
 
-Once a PR is merged, the packages are being built by COPR infrastructure within the [ovirt/ovirt-master-snapshot](https://copr.fedorainfracloud.org/coprs/ovirt/ovirt-master-snapshot/) project.
+Once a PR is merged, the packages are being built by GitHub Actions and published to the
+[oVirt master snapshot repository](https://resources.ovirt.org/pub/ovirt-master-snapshot/rpm/) on resources.ovirt.org.
 
-Manual and automated testing can then be done using the [snapshot composes provided by COPR](/develop/dev-process/install-nightly-snapshot.html).
+Manual and automated testing can then be done using the [master snapshot repository](/develop/dev-process/install-nightly-snapshot.html).
 
 Instructions on how to get your package added to this flow are provided here:
 - [Migrating a project from Gerrit to GitHub](/develop/developer-guide/migrating_to_github.html)
-- [Adding a project to ovirt-master-snapshot COPR repository](/develop/release-management/process/add_a_package_to_copr.html)
+- [Adding a project to the master snapshot repository](/develop/release-management/process/add_a_package_to_master_snapshot.html)
 
 ## Pre release phase
 
@@ -64,7 +65,7 @@ fkinit -u <your CentOS/Fedora account username>
 centos-cert -u <your CentOS/Fedora account username>
 ```
 
-A typical build is done by taking a src.rpm from the COPR [ovirt/ovirt-master-snapshot Builds](https://copr.fedorainfracloud.org/coprs/ovirt/ovirt-master-snapshot/builds/)
+A typical build is done by taking a src.rpm from the [master snapshot repository](https://resources.ovirt.org/pub/ovirt-master-snapshot/rpm/)
 and rebuilding with:
 
 ```bash

@@ -32,18 +32,17 @@ subscription-manager repos --enable codeready-builder-for-rhel-10-x86_64-rpms
 
 **Note:** Previous steps with subscription managers are not needed for AlmaLinux distro's.
 
-Once a minimal RHEL 9.x (or derivative like AlmaLinux) system has been built, you can install the pre-production master snapshots (oVirt Release 4.5.6 + Engine 4.5.7)
+Once a minimal RHEL 9.x (or derivative like AlmaLinux) system has been built, you can install the pre-production master snapshots:
 
 ```bash
-dnf copr enable -y ovirt/ovirt-master-snapshot rhel-9-x86_64
-dnf install -y ovirt-release-master
+dnf install -y https://resources.ovirt.org/pub/ovirt-master-snapshot/rpm/el9/ovirt-release-master.rpm
 ```
 
 Or for RHEL 10.x and derivatives:
 
 ```bash
-dnf copr enable -y ovirt/ovirt-master-snapshot rhel-10-x86_64
-dnf install -y ovirt-release-master epel-release
+dnf install -y https://resources.ovirt.org/pub/ovirt-master-snapshot/rpm/el10/ovirt-release-master.rpm
+dnf install -y epel-release
 ```
 
 At this point you can choose to install the :
